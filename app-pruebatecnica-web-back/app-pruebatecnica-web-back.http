@@ -1,0 +1,6 @@
+@app_pruebatecnica_web_back_HostAddress = http://localhost:5219
+
+GET {{app_pruebatecnica_web_back_HostAddress}}/test/
+Accept: application/json
+
+###
